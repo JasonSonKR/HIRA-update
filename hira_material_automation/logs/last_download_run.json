@@ -3,1218 +3,177 @@
   "periods": [
     "2026-01~2026-12"
   ],
-  "processed": 12,
-  "failure_count": 0,
-  "failures": [],
+  "processed": 0,
+  "failure_count": 12,
+  "failures": [
+    {
+      "category_code": "250099",
+      "category_name": "관절경 수술시 사용하는 활액 임시대체재",
+      "target_range": "2026-01~2026-12",
+      "error": "Page.goto: net::ERR_EMPTY_RESPONSE at https://opendata.hira.or.kr/op/opc/olapMaterialTab3.do\nCall log:\n  - navigating to \"https://opendata.hira.or.kr/op/opc/olapMaterialTab3.do\", waiting until \"networkidle\"\n"
+    },
+    {
+      "category_code": "040021",
+      "category_name": "ALL SUTURE ANCHOR",
+      "target_range": "2026-01~2026-12",
+      "error": "Page.goto: net::ERR_EMPTY_RESPONSE at https://opendata.hira.or.kr/op/opc/olapMaterialTab3.do\nCall log:\n  - navigating to \"https://opendata.hira.or.kr/op/opc/olapMaterialTab3.do\", waiting until \"networkidle\"\n"
+    },
+    {
+      "category_code": "040019",
+      "category_name": "비금속성 ANCHOR",
+      "target_range": "2026-01~2026-12",
+      "error": "Page.goto: net::ERR_EMPTY_RESPONSE at https://opendata.hira.or.kr/op/opc/olapMaterialTab3.do\nCall log:\n  - navigating to \"https://opendata.hira.or.kr/op/opc/olapMaterialTab3.do\", waiting until \"networkidle\"\n"
+    },
+    {
+      "category_code": "041001",
+      "category_name": "관절경 CANNULA",
+      "target_range": "2026-01~2026-12",
+      "error": "Page.goto: net::ERR_EMPTY_RESPONSE at https://opendata.hira.or.kr/op/opc/olapMaterialTab3.do\nCall log:\n  - navigating to \"https://opendata.hira.or.kr/op/opc/olapMaterialTab3.do\", waiting until \"networkidle\"\n"
+    },
+    {
+      "category_code": "040023",
+      "category_name": "십자인대고정용 일차 고정재 - SCREW,BUTTON 등(금속류)",
+      "target_range": "2026-01~2026-12",
+      "error": "Page.goto: net::ERR_EMPTY_RESPONSE at https://opendata.hira.or.kr/op/opc/olapMaterialTab3.do\nCall log:\n  - navigating to \"https://opendata.hira.or.kr/op/opc/olapMaterialTab3.do\", waiting until \"networkidle\"\n"
+    },
+    {
+      "category_code": "040012",
+      "category_name": "십자인대고정용-INTERFERENCE SCREW(흡수성)",
+      "target_range": "2026-01~2026-12",
+      "error": "Page.goto: net::ERR_EMPTY_RESPONSE at https://opendata.hira.or.kr/op/opc/olapMaterialTab3.do\nCall log:\n  - navigating to \"https://opendata.hira.or.kr/op/opc/olapMaterialTab3.do\", waiting until \"networkidle\"\n"
+    },
+    {
+      "category_code": "040028",
+      "category_name": "1회용 관절 봉합용 NEEDLE(분리형)",
+      "target_range": "2026-01~2026-12",
+      "error": "Page.goto: net::ERR_EMPTY_RESPONSE at https://opendata.hira.or.kr/op/opc/olapMaterialTab3.do\nCall log:\n  - navigating to \"https://opendata.hira.or.kr/op/opc/olapMaterialTab3.do\", waiting until \"networkidle\"\n"
+    },
+    {
+      "category_code": "040017",
+      "category_name": "반월상연골봉합술용-DOUBLE ARM",
+      "target_range": "2026-01~2026-12",
+      "error": "Page.goto: net::ERR_EMPTY_RESPONSE at https://opendata.hira.or.kr/op/opc/olapMaterialTab3.do\nCall log:\n  - navigating to \"https://opendata.hira.or.kr/op/opc/olapMaterialTab3.do\", waiting until \"networkidle\"\n"
+    },
+    {
+      "category_code": "040029",
+      "category_name": "1회용 관절 봉합용 NEEDLE(일체형)",
+      "target_range": "2026-01~2026-12",
+      "error": "Page.goto: net::ERR_EMPTY_RESPONSE at https://opendata.hira.or.kr/op/opc/olapMaterialTab3.do\nCall log:\n  - navigating to \"https://opendata.hira.or.kr/op/opc/olapMaterialTab3.do\", waiting until \"networkidle\"\n"
+    },
+    {
+      "category_code": "040026",
+      "category_name": "반월상연골봉합술용-SCREW,ANCHOR",
+      "target_range": "2026-01~2026-12",
+      "error": "Page.goto: net::ERR_EMPTY_RESPONSE at https://opendata.hira.or.kr/op/opc/olapMaterialTab3.do\nCall log:\n  - navigating to \"https://opendata.hira.or.kr/op/opc/olapMaterialTab3.do\", waiting until \"networkidle\"\n"
+    },
+    {
+      "category_code": "900086",
+      "category_name": "연조직 재건용",
+      "target_range": "2026-01~2026-12",
+      "error": "Page.goto: net::ERR_EMPTY_RESPONSE at https://opendata.hira.or.kr/op/opc/olapMaterialTab3.do\nCall log:\n  - navigating to \"https://opendata.hira.or.kr/op/opc/olapMaterialTab3.do\", waiting until \"networkidle\"\n"
+    },
+    {
+      "category_code": "900129",
+      "category_name": "척추경막외 유착방지제",
+      "target_range": "2026-01~2026-12",
+      "error": "Page.goto: net::ERR_EMPTY_RESPONSE at https://opendata.hira.or.kr/op/opc/olapMaterialTab3.do\nCall log:\n  - navigating to \"https://opendata.hira.or.kr/op/opc/olapMaterialTab3.do\", waiting until \"networkidle\"\n"
+    }
+  ],
   "deleted_outputs": {
     "deleted_raw_files": [
-      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/raw/202601_202611__arthroscopy_suture_needle_detachable__040028.xlsx",
-      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/raw/202601_202611__acl_interference_screw_absorbable__040012.xlsx",
-      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/raw/202601_202611__temporary_synovial_substitute__250099.xlsx",
-      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/raw/202601_202611__nonmetal_anchor__040019.xlsx",
-      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/raw/202601_202611__arthroscopy_cannula__041001.xlsx",
-      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/raw/202601_202611__acl_primary_fixation_metal__040023.xlsx",
-      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/raw/202601_202611__all_suture_anchor__040021.xlsx",
-      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/raw/202601_202611__epidural_adhesion_barrier__900129.xlsx"
+      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/raw/202601_202612__nonmetal_anchor__040019.xlsx",
+      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/raw/202601_202612__all_suture_anchor__040021.xlsx",
+      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/raw/202601_202612__temporary_synovial_substitute__250099.xlsx",
+      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/raw/202601_202612__arthroscopy_cannula__041001.xlsx",
+      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/raw/202601_202612__arthroscopy_suture_needle_detachable__040028.xlsx",
+      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/raw/202601_202612__acl_interference_screw_absorbable__040012.xlsx",
+      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/raw/202601_202612__acl_primary_fixation_metal__040023.xlsx",
+      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/raw/202601_202612__epidural_adhesion_barrier__900129.xlsx"
     ],
     "deleted_monthly_files": [
-      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202611__acl_interference_screw_absorbable__040012__normalized.csv",
-      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202611__all_suture_anchor__040021__normalized.xlsx",
-      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202611__arthroscopy_suture_needle_detachable__040028__normalized.csv",
-      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202611__acl_primary_fixation_metal__040023__normalized.xlsx",
-      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202611__all_suture_anchor__040021__normalized.csv",
-      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202611__epidural_adhesion_barrier__900129__normalized.csv",
-      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202611__arthroscopy_cannula__041001__normalized.xlsx",
-      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202611__arthroscopy_suture_needle_detachable__040028__normalized.xlsx",
-      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202611__arthroscopy_cannula__041001__normalized.csv",
-      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202611__nonmetal_anchor__040019__normalized.xlsx",
-      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202611__acl_interference_screw_absorbable__040012__normalized.xlsx",
-      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202611__epidural_adhesion_barrier__900129__normalized.xlsx",
-      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202611__acl_primary_fixation_metal__040023__normalized.csv",
-      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202611__nonmetal_anchor__040019__normalized.csv",
-      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202611__temporary_synovial_substitute__250099__normalized.xlsx",
-      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202611__temporary_synovial_substitute__250099__normalized.csv"
+      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202612__temporary_synovial_substitute__250099__normalized.xlsx",
+      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202612__nonmetal_anchor__040019__normalized.xlsx",
+      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202612__arthroscopy_cannula__041001__normalized.csv",
+      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202612__acl_primary_fixation_metal__040023__normalized.csv",
+      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202612__acl_interference_screw_absorbable__040012__normalized.xlsx",
+      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202612__arthroscopy_cannula__041001__normalized.xlsx",
+      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202612__temporary_synovial_substitute__250099__normalized.csv",
+      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202612__acl_interference_screw_absorbable__040012__normalized.csv",
+      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202612__arthroscopy_suture_needle_detachable__040028__normalized.csv",
+      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202612__epidural_adhesion_barrier__900129__normalized.xlsx",
+      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202612__all_suture_anchor__040021__normalized.xlsx",
+      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202612__arthroscopy_suture_needle_detachable__040028__normalized.xlsx",
+      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202612__all_suture_anchor__040021__normalized.csv",
+      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202612__epidural_adhesion_barrier__900129__normalized.csv",
+      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202612__acl_primary_fixation_metal__040023__normalized.xlsx",
+      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202612__nonmetal_anchor__040019__normalized.csv"
     ]
   },
   "master_report": {
-    "generated_at": "2026-12-05T12:19:38+09:00",
+    "generated_at": "2026-12-16T00:35:55+09:00",
     "category_reports": [
       {
         "category_code": "250099",
         "category_name": "관절경 수술시 사용하는 활액 임시대체재",
         "sheet_name": "250099_관절경 수술시 사용하는 활액 임시대체재",
         "duplicates_removed": 0,
-        "row_count": 60
+        "row_count": 50
       },
       {
         "category_code": "040021",
         "category_name": "ALL SUTURE ANCHOR",
         "sheet_name": "040021_ALL SUTURE ANCHOR",
         "duplicates_removed": 0,
-        "row_count": 82
+        "row_count": 72
       },
       {
         "category_code": "040019",
         "category_name": "비금속성 ANCHOR",
         "sheet_name": "040019_비금속성 ANCHOR",
         "duplicates_removed": 0,
-        "row_count": 82
+        "row_count": 72
       },
       {
         "category_code": "041001",
         "category_name": "관절경 CANNULA",
         "sheet_name": "041001_관절경 CANNULA",
         "duplicates_removed": 0,
-        "row_count": 82
+        "row_count": 72
       },
       {
         "category_code": "040023",
         "category_name": "십자인대고정용 일차 고정재 - SCREW,BUTTON 등(금속류)",
         "sheet_name": "040023_십자인대고정용 일차 고정재 - SCREW,B",
         "duplicates_removed": 0,
-        "row_count": 82
+        "row_count": 72
       },
       {
         "category_code": "040012",
         "category_name": "십자인대고정용-INTERFERENCE SCREW(흡수성)",
         "sheet_name": "040012_십자인대고정용-INTERFERENCE SCR",
         "duplicates_removed": 0,
-        "row_count": 82
+        "row_count": 72
       },
       {
         "category_code": "040028",
         "category_name": "1회용 관절 봉합용 NEEDLE(분리형)",
         "sheet_name": "040028_1회용 관절 봉합용 NEEDLE(분리형)",
         "duplicates_removed": 0,
-        "row_count": 82
+        "row_count": 72
       },
       {
         "category_code": "900129",
         "category_name": "척추경막외 유착방지제",
         "sheet_name": "900129_척추경막외 유착방지제",
         "duplicates_removed": 0,
-        "row_count": 82
+        "row_count": 72
       }
     ],
     "all_categories": {
-      "row_count": 634
+      "row_count": 554
     },
     "duplicates_removed": 0,
     "summary_workbook_path": "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/master/hira_material_summary.xlsx"
   },
-  "results": [
-    {
-      "category_code": "250099",
-      "category_name": "관절경 수술시 사용하는 활액 임시대체재",
-      "target_range": "2026-01~2026-12",
-      "raw_file": "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/raw/202601_202612__temporary_synovial_substitute__250099.xlsx",
-      "monthly_csv": "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202612__temporary_synovial_substitute__250099__normalized.csv",
-      "action": "new",
-      "table_preview": [
-        [
-          "",
-          "",
-          "보험자구분",
-          "건강보험",
-          "의료급여"
-        ],
-        [
-          "기간",
-          "중분류코드",
-          "중분류명",
-          "청구량",
-          "청구금액",
-          "청구량",
-          "청구금액"
-        ],
-        [
-          "2026년 10월",
-          "250099",
-          "관절경 수술시 사용하는 활액 임시대체재",
-          "7,328",
-          "732,124,719",
-          "306",
-          "29,779,795"
-        ],
-        [
-          "2026년 09월",
-          "250099",
-          "관절경 수술시 사용하는 활액 임시대체재",
-          "7,751",
-          "749,956,612",
-          "288",
-          "27,183,086"
-        ],
-        [
-          "2026년 08월",
-          "250099",
-          "관절경 수술시 사용하는 활액 임시대체재",
-          "7,761",
-          "751,895,843",
-          "300",
-          "28,439,852"
-        ],
-        [
-          "2026년 07월",
-          "250099",
-          "관절경 수술시 사용하는 활액 임시대체재",
-          "7,349",
-          "719,247,659",
-          "271",
-          "25,194,515"
-        ],
-        [
-          "2026년 06월",
-          "250099",
-          "관절경 수술시 사용하는 활액 임시대체재",
-          "7,925",
-          "749,605,248",
-          "321",
-          "29,779,941"
-        ],
-        [
-          "2026년 05월",
-          "250099",
-          "관절경 수술시 사용하는 활액 임시대체재",
-          "6,130",
-          "591,871,831",
-          "271",
-          "25,858,517"
-        ],
-        [
-          "2026년 04월",
-          "250099",
-          "관절경 수술시 사용하는 활액 임시대체재",
-          "7,890",
-          "775,192,530",
-          "296",
-          "29,357,281"
-        ],
-        [
-          "2026년 03월",
-          "250099",
-          "관절경 수술시 사용하는 활액 임시대체재",
-          "8,415",
-          "827,484,459",
-          "275",
-          "26,168,529"
-        ]
-      ],
-      "no_data": false,
-      "attempts": 1,
-      "raw_changed": true,
-      "raw_hash": "4d48b7dc41b9e4cce5cb6f22068ef669a5c43b5f3e4068aea1ed0463556f2959",
-      "previous_raw_hash": "",
-      "normalized": {
-        "source_file": "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/raw/202601_202612__temporary_synovial_substitute__250099.xlsx",
-        "processed_at": "2026-12-05T02:49:20",
-        "sha256": "4d48b7dc41b9e4cce5cb6f22068ef669a5c43b5f3e4068aea1ed0463556f2959",
-        "source_kind": "xlsx",
-        "row_count": 10,
-        "column_count": 7,
-        "matched_keywords": 2,
-        "csv_path": "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202612__temporary_synovial_substitute__250099__normalized.csv",
-        "xlsx_path": "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202612__temporary_synovial_substitute__250099__normalized.xlsx",
-        "headers": [
-          "기간",
-          "중분류코드",
-          "중분류코드분류명",
-          "건강보험 | 청구량",
-          "건강보험 | 청구금액",
-          "의료급여 | 청구량",
-          "의료급여 | 청구금액"
-        ],
-        "preview_row": [
-          "2026년 10월",
-          "250099",
-          "관절경 수술시 사용하는 활액 임시대체재",
-          "7328",
-          "732124719",
-          "306",
-          "29779795"
-        ]
-      },
-      "monthly_xlsx": "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202612__temporary_synovial_substitute__250099__normalized.xlsx"
-    },
-    {
-      "category_code": "040021",
-      "category_name": "ALL SUTURE ANCHOR",
-      "target_range": "2026-01~2026-12",
-      "raw_file": "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/raw/202601_202612__all_suture_anchor__040021.xlsx",
-      "monthly_csv": "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202612__all_suture_anchor__040021__normalized.csv",
-      "action": "new",
-      "table_preview": [
-        [
-          "",
-          "",
-          "보험자구분",
-          "건강보험",
-          "의료급여"
-        ],
-        [
-          "기간",
-          "중분류코드",
-          "중분류명",
-          "청구량",
-          "청구금액",
-          "청구량",
-          "청구금액"
-        ],
-        [
-          "2026년 10월",
-          "040021",
-          "ALL SUTURE ANCHOR",
-          "8,338",
-          "1,694,628,202",
-          "231",
-          "46,240,570"
-        ],
-        [
-          "2026년 09월",
-          "040021",
-          "ALL SUTURE ANCHOR",
-          "9,097",
-          "1,846,600,151",
-          "342",
-          "67,745,918"
-        ],
-        [
-          "2026년 08월",
-          "040021",
-          "ALL SUTURE ANCHOR",
-          "8,862",
-          "1,795,446,431",
-          "396",
-          "79,156,311"
-        ],
-        [
-          "2026년 07월",
-          "040021",
-          "ALL SUTURE ANCHOR",
-          "8,796",
-          "1,788,165,579",
-          "312",
-          "62,344,560"
-        ],
-        [
-          "2026년 06월",
-          "040021",
-          "ALL SUTURE ANCHOR",
-          "9,146",
-          "1,846,200,071",
-          "333",
-          "66,458,493"
-        ],
-        [
-          "2026년 05월",
-          "040021",
-          "ALL SUTURE ANCHOR",
-          "7,361",
-          "1,469,420,814",
-          "221",
-          "43,768,765"
-        ],
-        [
-          "2026년 04월",
-          "040021",
-          "ALL SUTURE ANCHOR",
-          "9,051",
-          "1,804,533,361",
-          "339",
-          "67,089,286"
-        ],
-        [
-          "2026년 03월",
-          "040021",
-          "ALL SUTURE ANCHOR",
-          "9,265",
-          "1,848,149,226",
-          "249",
-          "49,250,345"
-        ]
-      ],
-      "no_data": false,
-      "attempts": 1,
-      "raw_changed": true,
-      "raw_hash": "1eb43634309216f199dee87e0171a4ab89c1d314ba42b463e681e0a157e5ab53",
-      "previous_raw_hash": "",
-      "normalized": {
-        "source_file": "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/raw/202601_202612__all_suture_anchor__040021.xlsx",
-        "processed_at": "2026-12-05T02:49:43",
-        "sha256": "1eb43634309216f199dee87e0171a4ab89c1d314ba42b463e681e0a157e5ab53",
-        "source_kind": "xlsx",
-        "row_count": 10,
-        "column_count": 7,
-        "matched_keywords": 2,
-        "csv_path": "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202612__all_suture_anchor__040021__normalized.csv",
-        "xlsx_path": "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202612__all_suture_anchor__040021__normalized.xlsx",
-        "headers": [
-          "기간",
-          "중분류코드",
-          "중분류코드분류명",
-          "건강보험 | 청구량",
-          "건강보험 | 청구금액",
-          "의료급여 | 청구량",
-          "의료급여 | 청구금액"
-        ],
-        "preview_row": [
-          "2026년 10월",
-          "040021",
-          "ALL SUTURE ANCHOR",
-          "8338",
-          "1694628202",
-          "231",
-          "46240570"
-        ]
-      },
-      "monthly_xlsx": "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202612__all_suture_anchor__040021__normalized.xlsx"
-    },
-    {
-      "category_code": "040019",
-      "category_name": "비금속성 ANCHOR",
-      "target_range": "2026-01~2026-12",
-      "raw_file": "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/raw/202601_202612__nonmetal_anchor__040019.xlsx",
-      "monthly_csv": "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202612__nonmetal_anchor__040019__normalized.csv",
-      "action": "new",
-      "table_preview": [
-        [
-          "",
-          "",
-          "보험자구분",
-          "건강보험",
-          "의료급여"
-        ],
-        [
-          "기간",
-          "중분류코드",
-          "중분류명",
-          "청구량",
-          "청구금액",
-          "청구량",
-          "청구금액"
-        ],
-        [
-          "2026년 10월",
-          "040019",
-          "비금속성 ANCHOR",
-          "22,598",
-          "5,095,998,929",
-          "848",
-          "188,814,505"
-        ],
-        [
-          "2026년 09월",
-          "040019",
-          "비금속성 ANCHOR",
-          "22,430",
-          "5,051,322,647",
-          "882",
-          "196,394,754"
-        ],
-        [
-          "2026년 08월",
-          "040019",
-          "비금속성 ANCHOR",
-          "24,433",
-          "5,488,253,628",
-          "1,034",
-          "229,444,247"
-        ],
-        [
-          "2026년 07월",
-          "040019",
-          "비금속성 ANCHOR",
-          "23,154",
-          "5,215,241,421",
-          "883",
-          "198,265,696"
-        ],
-        [
-          "2026년 06월",
-          "040019",
-          "비금속성 ANCHOR",
-          "23,968",
-          "5,368,491,885",
-          "991",
-          "220,059,926"
-        ],
-        [
-          "2026년 05월",
-          "040019",
-          "비금속성 ANCHOR",
-          "19,866",
-          "4,401,418,047",
-          "751",
-          "164,083,577"
-        ],
-        [
-          "2026년 04월",
-          "040019",
-          "비금속성 ANCHOR",
-          "26,156",
-          "5,780,211,879",
-          "996",
-          "218,479,471"
-        ],
-        [
-          "2026년 03월",
-          "040019",
-          "비금속성 ANCHOR",
-          "25,898",
-          "5,734,114,910",
-          "927",
-          "202,938,316"
-        ]
-      ],
-      "no_data": false,
-      "attempts": 1,
-      "raw_changed": true,
-      "raw_hash": "4eaba67e101240808a57770657233199712f9ff127637496b5fbc30763d98cc2",
-      "previous_raw_hash": "",
-      "normalized": {
-        "source_file": "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/raw/202601_202612__nonmetal_anchor__040019.xlsx",
-        "processed_at": "2026-12-05T02:50:23",
-        "sha256": "4eaba67e101240808a57770657233199712f9ff127637496b5fbc30763d98cc2",
-        "source_kind": "xlsx",
-        "row_count": 10,
-        "column_count": 7,
-        "matched_keywords": 2,
-        "csv_path": "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202612__nonmetal_anchor__040019__normalized.csv",
-        "xlsx_path": "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202612__nonmetal_anchor__040019__normalized.xlsx",
-        "headers": [
-          "기간",
-          "중분류코드",
-          "중분류코드분류명",
-          "건강보험 | 청구량",
-          "건강보험 | 청구금액",
-          "의료급여 | 청구량",
-          "의료급여 | 청구금액"
-        ],
-        "preview_row": [
-          "2026년 10월",
-          "040019",
-          "비금속성 ANCHOR",
-          "22598",
-          "5095998929",
-          "848",
-          "188814505"
-        ]
-      },
-      "monthly_xlsx": "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202612__nonmetal_anchor__040019__normalized.xlsx"
-    },
-    {
-      "category_code": "041001",
-      "category_name": "관절경 CANNULA",
-      "target_range": "2026-01~2026-12",
-      "raw_file": "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/raw/202601_202612__arthroscopy_cannula__041001.xlsx",
-      "monthly_csv": "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202612__arthroscopy_cannula__041001__normalized.csv",
-      "action": "new",
-      "table_preview": [
-        [
-          "",
-          "",
-          "보험자구분",
-          "건강보험",
-          "의료급여"
-        ],
-        [
-          "기간",
-          "중분류코드",
-          "중분류명",
-          "청구량",
-          "청구금액",
-          "청구량",
-          "청구금액"
-        ],
-        [
-          "2026년 10월",
-          "041001",
-          "관절경 CANNULA",
-          "19,777",
-          "896,701,752",
-          "759",
-          "34,421,007"
-        ],
-        [
-          "2026년 09월",
-          "041001",
-          "관절경 CANNULA",
-          "20,526",
-          "930,622,651",
-          "785",
-          "35,556,862"
-        ],
-        [
-          "2026년 08월",
-          "041001",
-          "관절경 CANNULA",
-          "21,263",
-          "962,513,356",
-          "901",
-          "40,717,262"
-        ],
-        [
-          "2026년 07월",
-          "041001",
-          "관절경 CANNULA",
-          "20,256",
-          "917,301,747",
-          "762",
-          "34,422,170"
-        ],
-        [
-          "2026년 06월",
-          "041001",
-          "관절경 CANNULA",
-          "21,236",
-          "957,312,310",
-          "885",
-          "39,776,301"
-        ],
-        [
-          "2026년 05월",
-          "041001",
-          "관절경 CANNULA",
-          "17,462",
-          "777,339,990",
-          "650",
-          "28,905,534"
-        ],
-        [
-          "2026년 04월",
-          "041001",
-          "관절경 CANNULA",
-          "23,194",
-          "1,031,576,837",
-          "848",
-          "37,699,708"
-        ],
-        [
-          "2026년 03월",
-          "041001",
-          "관절경 CANNULA",
-          "23,752",
-          "1,056,760,049",
-          "783",
-          "34,792,131"
-        ]
-      ],
-      "no_data": false,
-      "attempts": 1,
-      "raw_changed": true,
-      "raw_hash": "aa50febabea7ea6887554c946140342cfec64d45da94b834557a4489677680fa",
-      "previous_raw_hash": "",
-      "normalized": {
-        "source_file": "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/raw/202601_202612__arthroscopy_cannula__041001.xlsx",
-        "processed_at": "2026-12-05T02:50:38",
-        "sha256": "aa50febabea7ea6887554c946140342cfec64d45da94b834557a4489677680fa",
-        "source_kind": "xlsx",
-        "row_count": 10,
-        "column_count": 7,
-        "matched_keywords": 2,
-        "csv_path": "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202612__arthroscopy_cannula__041001__normalized.csv",
-        "xlsx_path": "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202612__arthroscopy_cannula__041001__normalized.xlsx",
-        "headers": [
-          "기간",
-          "중분류코드",
-          "중분류코드분류명",
-          "건강보험 | 청구량",
-          "건강보험 | 청구금액",
-          "의료급여 | 청구량",
-          "의료급여 | 청구금액"
-        ],
-        "preview_row": [
-          "2026년 10월",
-          "041001",
-          "관절경 CANNULA",
-          "19777",
-          "896701752",
-          "759",
-          "34421007"
-        ]
-      },
-      "monthly_xlsx": "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202612__arthroscopy_cannula__041001__normalized.xlsx"
-    },
-    {
-      "category_code": "040023",
-      "category_name": "십자인대고정용 일차 고정재 - SCREW,BUTTON 등(금속류)",
-      "target_range": "2026-01~2026-12",
-      "raw_file": "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/raw/202601_202612__acl_primary_fixation_metal__040023.xlsx",
-      "monthly_csv": "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202612__acl_primary_fixation_metal__040023__normalized.csv",
-      "action": "new",
-      "table_preview": [
-        [
-          "",
-          "",
-          "보험자구분",
-          "건강보험",
-          "의료급여"
-        ],
-        [
-          "기간",
-          "중분류코드",
-          "중분류명",
-          "청구량",
-          "청구금액",
-          "청구량",
-          "청구금액"
-        ],
-        [
-          "2026년 10월",
-          "040023",
-          "십자인대고정용 일차 고정재 - SCREW,BUTTON 등(금속류)",
-          "1,261",
-          "231,190,345",
-          "26",
-          "4,834,353"
-        ],
-        [
-          "2026년 09월",
-          "040023",
-          "십자인대고정용 일차 고정재 - SCREW,BUTTON 등(금속류)",
-          "1,161",
-          "215,089,182",
-          "23",
-          "4,173,779"
-        ],
-        [
-          "2026년 08월",
-          "040023",
-          "십자인대고정용 일차 고정재 - SCREW,BUTTON 등(금속류)",
-          "1,388",
-          "255,585,312",
-          "22",
-          "4,022,423"
-        ],
-        [
-          "2026년 07월",
-          "040023",
-          "십자인대고정용 일차 고정재 - SCREW,BUTTON 등(금속류)",
-          "1,347",
-          "247,623,108",
-          "17",
-          "3,041,436"
-        ],
-        [
-          "2026년 06월",
-          "040023",
-          "십자인대고정용 일차 고정재 - SCREW,BUTTON 등(금속류)",
-          "1,436",
-          "263,849,383",
-          "21",
-          "3,801,709"
-        ],
-        [
-          "2026년 05월",
-          "040023",
-          "십자인대고정용 일차 고정재 - SCREW,BUTTON 등(금속류)",
-          "1,073",
-          "194,504,055",
-          "18",
-          "3,269,770"
-        ],
-        [
-          "2026년 04월",
-          "040023",
-          "십자인대고정용 일차 고정재 - SCREW,BUTTON 등(금속류)",
-          "1,167",
-          "211,081,143",
-          "26",
-          "4,766,570"
-        ],
-        [
-          "2026년 03월",
-          "040023",
-          "십자인대고정용 일차 고정재 - SCREW,BUTTON 등(금속류)",
-          "1,249",
-          "225,704,687",
-          "27",
-          "4,940,488"
-        ]
-      ],
-      "no_data": false,
-      "attempts": 1,
-      "raw_changed": true,
-      "raw_hash": "17097d6f9a66df7e52d3193b17397060eec764d2b25ac950a95d65ba1672c5da",
-      "previous_raw_hash": "",
-      "normalized": {
-        "source_file": "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/raw/202601_202612__acl_primary_fixation_metal__040023.xlsx",
-        "processed_at": "2026-12-05T02:51:19",
-        "sha256": "17097d6f9a66df7e52d3193b17397060eec764d2b25ac950a95d65ba1672c5da",
-        "source_kind": "xlsx",
-        "row_count": 10,
-        "column_count": 7,
-        "matched_keywords": 2,
-        "csv_path": "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202612__acl_primary_fixation_metal__040023__normalized.csv",
-        "xlsx_path": "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202612__acl_primary_fixation_metal__040023__normalized.xlsx",
-        "headers": [
-          "기간",
-          "중분류코드",
-          "중분류코드분류명",
-          "건강보험 | 청구량",
-          "건강보험 | 청구금액",
-          "의료급여 | 청구량",
-          "의료급여 | 청구금액"
-        ],
-        "preview_row": [
-          "2026년 10월",
-          "040023",
-          "십자인대고정용 일차 고정재 - SCREW,BUTTON 등(금속류)",
-          "1261",
-          "231190345",
-          "26",
-          "4834353"
-        ]
-      },
-      "monthly_xlsx": "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202612__acl_primary_fixation_metal__040023__normalized.xlsx"
-    },
-    {
-      "category_code": "040012",
-      "category_name": "십자인대고정용-INTERFERENCE SCREW(흡수성)",
-      "target_range": "2026-01~2026-12",
-      "raw_file": "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/raw/202601_202612__acl_interference_screw_absorbable__040012.xlsx",
-      "monthly_csv": "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202612__acl_interference_screw_absorbable__040012__normalized.csv",
-      "action": "new",
-      "table_preview": [
-        [
-          "",
-          "",
-          "보험자구분",
-          "건강보험",
-          "의료급여"
-        ],
-        [
-          "기간",
-          "중분류코드",
-          "중분류명",
-          "청구량",
-          "청구금액",
-          "청구량",
-          "청구금액"
-        ],
-        [
-          "2026년 10월",
-          "040012",
-          "십자인대고정용-INTERFERENCE SCREW(흡수성)",
-          "1,342",
-          "137,359,086",
-          "26",
-          "2,679,883"
-        ],
-        [
-          "2026년 09월",
-          "040012",
-          "십자인대고정용-INTERFERENCE SCREW(흡수성)",
-          "1,243",
-          "127,779,075",
-          "22",
-          "2,267,491"
-        ],
-        [
-          "2026년 08월",
-          "040012",
-          "십자인대고정용-INTERFERENCE SCREW(흡수성)",
-          "1,610",
-          "164,918,577",
-          "35",
-          "3,495,238"
-        ],
-        [
-          "2026년 07월",
-          "040012",
-          "십자인대고정용-INTERFERENCE SCREW(흡수성)",
-          "1,502",
-          "153,733,453",
-          "24",
-          "2,396,099"
-        ],
-        [
-          "2026년 06월",
-          "040012",
-          "십자인대고정용-INTERFERENCE SCREW(흡수성)",
-          "1,578",
-          "162,041,350",
-          "14",
-          "1,383,584"
-        ],
-        [
-          "2026년 05월",
-          "040012",
-          "십자인대고정용-INTERFERENCE SCREW(흡수성)",
-          "1,227",
-          "124,348,143",
-          "19",
-          "1,916,125"
-        ],
-        [
-          "2026년 04월",
-          "040012",
-          "십자인대고정용-INTERFERENCE SCREW(흡수성)",
-          "1,322",
-          "133,326,252",
-          "20",
-          "2,020,796"
-        ],
-        [
-          "2026년 03월",
-          "040012",
-          "십자인대고정용-INTERFERENCE SCREW(흡수성)",
-          "1,359",
-          "136,396,456",
-          "20",
-          "2,030,627"
-        ]
-      ],
-      "no_data": false,
-      "attempts": 1,
-      "raw_changed": true,
-      "raw_hash": "8b31edbc8955d502db882acb46b2c51e0211cf6c247cc1e2d925999bb48f66de",
-      "previous_raw_hash": "",
-      "normalized": {
-        "source_file": "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/raw/202601_202612__acl_interference_screw_absorbable__040012.xlsx",
-        "processed_at": "2026-12-05T02:51:28",
-        "sha256": "8b31edbc8955d502db882acb46b2c51e0211cf6c247cc1e2d925999bb48f66de",
-        "source_kind": "xlsx",
-        "row_count": 10,
-        "column_count": 7,
-        "matched_keywords": 2,
-        "csv_path": "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202612__acl_interference_screw_absorbable__040012__normalized.csv",
-        "xlsx_path": "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202612__acl_interference_screw_absorbable__040012__normalized.xlsx",
-        "headers": [
-          "기간",
-          "중분류코드",
-          "중분류코드분류명",
-          "건강보험 | 청구량",
-          "건강보험 | 청구금액",
-          "의료급여 | 청구량",
-          "의료급여 | 청구금액"
-        ],
-        "preview_row": [
-          "2026년 10월",
-          "040012",
-          "십자인대고정용-INTERFERENCE SCREW(흡수성)",
-          "1342",
-          "137359086",
-          "26",
-          "2679883"
-        ]
-      },
-      "monthly_xlsx": "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202612__acl_interference_screw_absorbable__040012__normalized.xlsx"
-    },
-    {
-      "category_code": "040028",
-      "category_name": "1회용 관절 봉합용 NEEDLE(분리형)",
-      "target_range": "2026-01~2026-12",
-      "raw_file": "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/raw/202601_202612__arthroscopy_suture_needle_detachable__040028.xlsx",
-      "monthly_csv": "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202612__arthroscopy_suture_needle_detachable__040028__normalized.csv",
-      "action": "new",
-      "table_preview": [
-        [
-          "",
-          "",
-          "보험자구분",
-          "건강보험",
-          "의료급여"
-        ],
-        [
-          "기간",
-          "중분류코드",
-          "중분류명",
-          "청구량",
-          "청구금액",
-          "청구량",
-          "청구금액"
-        ],
-        [
-          "2026년 10월",
-          "040028",
-          "1회용 관절 봉합용 NEEDLE(분리형)",
-          "4,080",
-          "351,722,494",
-          "182",
-          "15,464,754"
-        ],
-        [
-          "2026년 09월",
-          "040028",
-          "1회용 관절 봉합용 NEEDLE(분리형)",
-          "4,022",
-          "345,940,589",
-          "157",
-          "13,282,770"
-        ],
-        [
-          "2026년 08월",
-          "040028",
-          "1회용 관절 봉합용 NEEDLE(분리형)",
-          "4,370",
-          "375,178,833",
-          "189",
-          "15,902,007"
-        ],
-        [
-          "2026년 07월",
-          "040028",
-          "1회용 관절 봉합용 NEEDLE(분리형)",
-          "4,247",
-          "365,539,219",
-          "161",
-          "13,760,695"
-        ],
-        [
-          "2026년 06월",
-          "040028",
-          "1회용 관절 봉합용 NEEDLE(분리형)",
-          "4,385",
-          "375,251,479",
-          "172",
-          "14,527,064"
-        ],
-        [
-          "2026년 05월",
-          "040028",
-          "1회용 관절 봉합용 NEEDLE(분리형)",
-          "3,626",
-          "306,552,589",
-          "128",
-          "10,638,029"
-        ],
-        [
-          "2026년 04월",
-          "040028",
-          "1회용 관절 봉합용 NEEDLE(분리형)",
-          "4,733",
-          "399,902,560",
-          "191",
-          "16,122,939"
-        ],
-        [
-          "2026년 03월",
-          "040028",
-          "1회용 관절 봉합용 NEEDLE(분리형)",
-          "4,836",
-          "408,833,905",
-          "182",
-          "15,201,566"
-        ]
-      ],
-      "no_data": false,
-      "attempts": 1,
-      "raw_changed": true,
-      "raw_hash": "e7c37411802bebae78ce8e97fd140c2578b436ecf165401457507916ee4168a7",
-      "previous_raw_hash": "",
-      "normalized": {
-        "source_file": "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/raw/202601_202612__arthroscopy_suture_needle_detachable__040028.xlsx",
-        "processed_at": "2026-12-05T02:51:38",
-        "sha256": "e7c37411802bebae78ce8e97fd140c2578b436ecf165401457507916ee4168a7",
-        "source_kind": "xlsx",
-        "row_count": 10,
-        "column_count": 7,
-        "matched_keywords": 2,
-        "csv_path": "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202612__arthroscopy_suture_needle_detachable__040028__normalized.csv",
-        "xlsx_path": "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202612__arthroscopy_suture_needle_detachable__040028__normalized.xlsx",
-        "headers": [
-          "기간",
-          "중분류코드",
-          "중분류코드분류명",
-          "건강보험 | 청구량",
-          "건강보험 | 청구금액",
-          "의료급여 | 청구량",
-          "의료급여 | 청구금액"
-        ],
-        "preview_row": [
-          "2026년 10월",
-          "040028",
-          "1회용 관절 봉합용 NEEDLE(분리형)",
-          "4080",
-          "351722494",
-          "182",
-          "15464754"
-        ]
-      },
-      "monthly_xlsx": "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202612__arthroscopy_suture_needle_detachable__040028__normalized.xlsx"
-    },
-    {
-      "category_code": "040017",
-      "category_name": "반월상연골봉합술용-DOUBLE ARM",
-      "target_range": "2026-01~2026-12",
-      "raw_file": "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/raw/202601_202612__meniscus_double_arm__040017.xlsx",
-      "monthly_csv": "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202612__meniscus_double_arm__040017__normalized.csv",
-      "action": "query_timeout",
-      "table_preview": [],
-      "no_data": false,
-      "attempts": 3,
-      "warning": "The HIRA page query timed out."
-    },
-    {
-      "category_code": "040029",
-      "category_name": "1회용 관절 봉합용 NEEDLE(일체형)",
-      "target_range": "2026-01~2026-12",
-      "raw_file": "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/raw/202601_202612__arthroscopy_suture_needle_integrated__040029.xlsx",
-      "monthly_csv": "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202612__arthroscopy_suture_needle_integrated__040029__normalized.csv",
-      "action": "query_timeout",
-      "table_preview": [],
-      "no_data": false,
-      "attempts": 3,
-      "warning": "The HIRA page query timed out."
-    },
-    {
-      "category_code": "040026",
-      "category_name": "반월상연골봉합술용-SCREW,ANCHOR",
-      "target_range": "2026-01~2026-12",
-      "raw_file": "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/raw/202601_202612__meniscus_screw_anchor__040026.xlsx",
-      "monthly_csv": "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202612__meniscus_screw_anchor__040026__normalized.csv",
-      "action": "query_timeout",
-      "table_preview": [],
-      "no_data": false,
-      "attempts": 3,
-      "warning": "The HIRA page query timed out."
-    },
-    {
-      "category_code": "900086",
-      "category_name": "연조직 재건용",
-      "target_range": "2026-01~2026-12",
-      "raw_file": "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/raw/202601_202612__soft_tissue_reconstruction__900086.xlsx",
-      "monthly_csv": "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202612__soft_tissue_reconstruction__900086__normalized.csv",
-      "action": "query_timeout",
-      "table_preview": [],
-      "no_data": false,
-      "attempts": 3,
-      "warning": "The HIRA page query timed out."
-    },
-    {
-      "category_code": "900129",
-      "category_name": "척추경막외 유착방지제",
-      "target_range": "2026-01~2026-12",
-      "raw_file": "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/raw/202601_202612__epidural_adhesion_barrier__900129.xlsx",
-      "monthly_csv": "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202612__epidural_adhesion_barrier__900129__normalized.csv",
-      "action": "new",
-      "table_preview": [
-        [
-          "",
-          "",
-          "보험자구분",
-          "건강보험",
-          "의료급여"
-        ],
-        [
-          "기간",
-          "중분류코드",
-          "중분류명",
-          "청구량",
-          "청구금액",
-          "청구량",
-          "청구금액"
-        ],
-        [
-          "2026년 10월",
-          "900129",
-          "척추경막외 유착방지제",
-          "533",
-          "218,577,098",
-          "35",
-          "20,083,000"
-        ],
-        [
-          "2026년 09월",
-          "900129",
-          "척추경막외 유착방지제",
-          "563",
-          "229,092,296",
-          "25",
-          "16,169,000"
-        ],
-        [
-          "2026년 08월",
-          "900129",
-          "척추경막외 유착방지제",
-          "663",
-          "295,172,140",
-          "28",
-          "14,822,000"
-        ],
-        [
-          "2026년 07월",
-          "900129",
-          "척추경막외 유착방지제",
-          "640",
-          "252,668,167",
-          "19",
-          "9,918,960"
-        ],
-        [
-          "2026년 06월",
-          "900129",
-          "척추경막외 유착방지제",
-          "640",
-          "260,299,240",
-          "31",
-          "21,163,130"
-        ],
-        [
-          "2026년 05월",
-          "900129",
-          "척추경막외 유착방지제",
-          "507",
-          "213,198,760",
-          "26",
-          "13,013,994"
-        ],
-        [
-          "2026년 04월",
-          "900129",
-          "척추경막외 유착방지제",
-          "779",
-          "332,690,932",
-          "31",
-          "18,256,620"
-        ],
-        [
-          "2026년 03월",
-          "900129",
-          "척추경막외 유착방지제",
-          "702",
-          "296,838,654",
-          "29",
-          "15,330,000"
-        ]
-      ],
-      "no_data": false,
-      "attempts": 2,
-      "warning": "The HIRA page query timed out.",
-      "raw_changed": true,
-      "raw_hash": "ff45983204114018cf78f8ce5051343ce60e09b2217115df62b33c6dfa73ceaf",
-      "previous_raw_hash": "",
-      "normalized": {
-        "source_file": "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/raw/202601_202612__epidural_adhesion_barrier__900129.xlsx",
-        "processed_at": "2026-12-05T03:19:36",
-        "sha256": "ff45983204114018cf78f8ce5051343ce60e09b2217115df62b33c6dfa73ceaf",
-        "source_kind": "xlsx",
-        "row_count": 10,
-        "column_count": 7,
-        "matched_keywords": 2,
-        "csv_path": "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202612__epidural_adhesion_barrier__900129__normalized.csv",
-        "xlsx_path": "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202612__epidural_adhesion_barrier__900129__normalized.xlsx",
-        "headers": [
-          "기간",
-          "중분류코드",
-          "중분류코드분류명",
-          "건강보험 | 청구량",
-          "건강보험 | 청구금액",
-          "의료급여 | 청구량",
-          "의료급여 | 청구금액"
-        ],
-        "preview_row": [
-          "2026년 10월",
-          "900129",
-          "척추경막외 유착방지제",
-          "533",
-          "218577098",
-          "35",
-          "20083000"
-        ]
-      },
-      "monthly_xlsx": "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202612__epidural_adhesion_barrier__900129__normalized.xlsx"
-    }
-  ]
+  "results": []
 }
