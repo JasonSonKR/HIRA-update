@@ -80,37 +80,11 @@
     }
   ],
   "deleted_outputs": {
-    "deleted_raw_files": [
-      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/raw/202601_202612__nonmetal_anchor__040019.xlsx",
-      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/raw/202601_202612__all_suture_anchor__040021.xlsx",
-      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/raw/202601_202612__temporary_synovial_substitute__250099.xlsx",
-      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/raw/202601_202612__arthroscopy_cannula__041001.xlsx",
-      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/raw/202601_202612__arthroscopy_suture_needle_detachable__040028.xlsx",
-      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/raw/202601_202612__acl_interference_screw_absorbable__040012.xlsx",
-      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/raw/202601_202612__acl_primary_fixation_metal__040023.xlsx",
-      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/raw/202601_202612__epidural_adhesion_barrier__900129.xlsx"
-    ],
-    "deleted_monthly_files": [
-      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202612__temporary_synovial_substitute__250099__normalized.xlsx",
-      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202612__nonmetal_anchor__040019__normalized.xlsx",
-      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202612__arthroscopy_cannula__041001__normalized.csv",
-      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202612__acl_primary_fixation_metal__040023__normalized.csv",
-      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202612__acl_interference_screw_absorbable__040012__normalized.xlsx",
-      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202612__arthroscopy_cannula__041001__normalized.xlsx",
-      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202612__temporary_synovial_substitute__250099__normalized.csv",
-      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202612__acl_interference_screw_absorbable__040012__normalized.csv",
-      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202612__arthroscopy_suture_needle_detachable__040028__normalized.csv",
-      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202612__epidural_adhesion_barrier__900129__normalized.xlsx",
-      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202612__all_suture_anchor__040021__normalized.xlsx",
-      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202612__arthroscopy_suture_needle_detachable__040028__normalized.xlsx",
-      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202612__all_suture_anchor__040021__normalized.csv",
-      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202612__epidural_adhesion_barrier__900129__normalized.csv",
-      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202612__acl_primary_fixation_metal__040023__normalized.xlsx",
-      "/home/runner/work/HIRA-update/HIRA-update/hira_material_automation/output/monthly/202601_202612__nonmetal_anchor__040019__normalized.csv"
-    ]
+    "deleted_raw_files": [],
+    "deleted_monthly_files": []
   },
   "master_report": {
-    "generated_at": "2026-12-16T00:35:55+09:00",
+    "generated_at": "2026-12-25T10:22:27+09:00",
     "category_reports": [
       {
         "category_code": "250099",
